@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Geo Posicionamento Climático</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Geo Bairro</h1>
+    <h2>Encontre sua Localização</h2>
+    <p>Preencha os dados abaixo para começar</p>
+  </header>
+
+  <main>
+    <section class="container formulario-section">
+      <form id="formularioLocalizacao">
+        <div class="input-grupo">
+          <label for="estado">Estado</label>
+          <input type="text" id="estado" placeholder="Digite seu estado">
+        </div>
+        <div class="input-grupo">
+          <label for="cidade">Cidade</label>
+          <input type="text" id="cidade" placeholder="Digite sua cidade">
+        </div>
+        <div class="input-grupo">
+          <label for="bairro">Bairro</label>
+          <input type="text" id="bairro" placeholder="Digite seu bairro">
+        </div>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+<!-- Mapa (inicialmente ficará oculto) -->
+<h2 id="mapaTitle" class="section-titulo" style="display: none;">Mapa da Localização</h2>
+<section class="container" id="mapaSection" style="display: none;">
+  <div id="mapa"></div>
+</section>
+
+<!-- Visualização do infográfico -->
+<section id="resultadoSection" style="display: none;">
+  <h2 class="section-titulo">Condições Meteorológicas</h2>
+  <div id="infografico"></div>
+
+  <!-- Previsão dos 7 dias seguintes -->
+  <h2 class="section-titulo">Previsão para os próximos 7 dias</h2>
+  <div class="container previsao-container">
+    <div id="previsao" class="previsao-grid"></div>
+  </div>
+</section>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="script.js"></script>
+</body>
+</html>
